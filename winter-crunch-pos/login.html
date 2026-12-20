@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sign in · Winter Crunch Cafe</title>
+<meta name="theme-color" content="#174B35">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<div class="login-wrap"><div class="card login-card">
+  <img class="logo" id="brandLogo" src="assets/logo.svg" alt="Winter Crunch Cafe logo">
+  <h1>Winter Crunch Cafe</h1><p class="muted">Administrator sign in</p>
+  <form id="loginForm" novalidate>
+    <div class="field"><label for="email">Email</label><input class="input" id="email" type="email" autocomplete="username" required></div>
+    <div class="field"><label for="password">Password</label><input class="input" id="password" type="password" autocomplete="current-password" required></div>
+    <button class="btn btn-primary btn-block" id="loginBtn" type="submit">Sign in</button>
+    <p style="text-align:center;margin-top:12px"><button type="button" class="link" id="forgotLink">Forgot password?</button></p>
+  </form>
+  <form id="resetForm" novalidate hidden>
+    <p class="muted">Enter the administrator email. We will send a reset link.</p>
+    <div class="field"><label for="resetEmail">Email</label><input class="input" id="resetEmail" type="email" autocomplete="username"></div>
+    <button class="btn btn-primary btn-block" id="resetBtn" type="submit">Send reset link</button>
+    <p style="text-align:center;margin-top:12px"><button type="button" class="link" id="backLink">Back to sign in</button></p>
+  </form>
+  <form id="newPwForm" novalidate hidden>
+    <p class="muted">Choose a new password (at least 8 characters).</p>
+    <div class="field"><label for="np1">New password</label><input class="input" id="np1" type="password" autocomplete="new-password"></div>
+    <div class="field"><label for="np2">Repeat password</label><input class="input" id="np2" type="password" autocomplete="new-password"></div>
+    <button class="btn btn-primary btn-block" type="submit">Save new password</button>
+  </form>
+  <div id="loginMsg" class="form-err" role="alert"></div>
+</div></div>
+<script src="js/vendor/supabase.js"></script>
+<script type="module" src="js/login.js"></script>
+</body>
+</html>
